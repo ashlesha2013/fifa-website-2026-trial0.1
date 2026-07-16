@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FIFA WORLD CUP 2026</title>
+    <style>
+        .section-box { 
+            background: rgba(0,0,0,.5); 
+            border: 2px solid rgba(255,255,255,.2); 
+            border-radius: 15px; 
+            padding: 30px; 
+            margin: 20px auto; 
+            max-width: 600px; 
+            text-align: left; 
+            backdrop-filter: blur(2px); 
+        }
+        .center { 
+            text-align: center; 
+        }
+        details { 
+            background: rgba(0,230,118,.1); 
+            padding: 20px; 
+            border-radius: 10px; 
+            cursor: pointer; 
+            border: 1px solid rgba(0,230,118,.3); 
+        }
+        .quiz-q { 
+            margin: 20px 0; 
+            border-bottom: 1px solid rgba(255,255,255,.1); 
+            padding-bottom: 15px; 
+        }
+        .quiz-q p { 
+            margin: 0 0 10px; 
+            font-weight: bold; 
+        }
+        input { 
+            margin: 6px 8px 6px 0; 
+            cursor: pointer; 
+        }
+        button { 
+            padding: 12px 24px; 
+            background: #00e676; 
+            border: none; 
+            font-weight: bold; 
+            cursor: pointer; 
+            border-radius: 6px; 
+            font-size: 1rem; 
+            transition: .2s; 
+        }
+        button:hover { 
+            background: #00b357; 
+        }
+
+                body { 
+            background: linear-gradient( rgba(0,0,0,.6), rgba(0,0,0,.6)), url('fifalogo.png') center/cover fixed; 
+            margin: 0; 
+            padding: 50px 0; 
+            font-family: sans-serif; 
+            color: #fff; 
+            text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="section-box center">
+    <h1 style="margin: 0 0 10px;">
+        Welcome to the FIFA WORLD CUP 2026
+    </h1>
+    <h4 style="margin: 0;">
+        Get ready for the ultimate Football experience!
+    </h4>
+</div>
+
+<div class="section-box">
+    <h2 class="center">Tournament Facts</h2>
+    <p>The 2026 FIFA World Cup will be jointly hosted by Canada, Mexico, and the United States.</p>
+    <p>This will be the first tournament to feature 48 teams instead of the usual 32!</p>
+    <p>Did you know? This is the 23rd FIFA WORLD CUP being held!</p>
+</div>
+
+<div class="section-box">
+    <h2 class="center">Host Countries Map</h2>
+    <p>The tournament will be hosted across Canada, Mexico, and the United States.</p>
+    <img src="fifamap.jpeg" 
+         alt="FIFA 2026 Map" 
+         style="width: 100%; border-radius: 8px; margin-top: 15px;">
+</div>
+
+<div class="section-box">
+    <h2 class="center">Tournament History</h2>
+    <p>FIFA (Fédération Internationale de Football Association) is an international governing body founded on 21 May 1904. It includes 211 member associations.</p>
+</div>
+
+<div class="section-box">
+    <details>
+        <summary style="font-weight: bold; font-size: 1.25rem;">
+            🏆 Test Your World Cup Knowledge
+        </summary>
+        <div class="quiz-q">
+            <p>1. How many total teams are competing in the 2026 match?</p>
+            <label><input type="radio" name="q1" value="no"> 32 Teams</label><br>
+            <label><input type="radio" name="q1" value="yes"> 48 Teams</label><br>
+            <label><input type="radio" name="q1" value="no"> 64 Teams</label>
+        </div>
+        <div class="quiz-q">
+            <p>2. Which nation holds the record for most World Cup trophy wins?</p>
+            <label><input type="radio" name="q2" value="no"> Germany</label><br>
+            <label><input type="radio" name="q2" value="no"> Italy</label><br>
+            <label><input type="radio" name="q2" value="yes"> Brazil</label>
+        </div>
+        <button onclick="checkScore()">Submit Answers</button>
+        <div id="quiz-result" style="margin-top: 20px; font-weight: bold; font-size: 1.2em; color: #00e676;"></div>
+    </details>
+</div>
+
+<script>
+function checkScore() {
+    let q1 = document.querySelector('input[name="q1"]:checked');
+    let q2 = document.querySelector('input[name="q2"]:checked');
+    
+    if (!q1 && !q2) {
+        return alert("Please select your answers before submitting!");
+    }
+    
+    let score = (q1?.value === 'yes' ? 1 : 0) + 
+                (q2?.value === 'yes' ? 1 : 0);
+                
+    document.getElementById('quiz-result').innerHTML = 
+        `Quiz Complete!<br>Your Final Score: ${score} out of 2.`;
+}
+</script>
+</body>
+</html>
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<title>FIFA 2026</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background: url(studum.jpeg) center/cover no-repeat;
+    }
+    img, h1, a {
+        position: absolute;
+    }
+    h1, a {
+        left: calc(30vw + 220px);
+        color: #fff;
+        opacity: 0;
+    }
+    img {
+        width: 200px;
+        height: 200px;
+        top: calc(50vh + 30px);
+        animation: roll 1.8s cubic-bezier(.215,.61,.355,1) forwards;
+    }
+    h1 {
+        font: 9rem Impact;
+        margin: 0;
+        letter-spacing: 2px;
+        backdrop-filter: blur(2px);
+        text-shadow: 4px 4px 0 #83c1f5;
+        bottom: calc(50vh - 175px);
+        transform-origin: bottom left;
+        animation: slam .5s cubic-bezier(.175,.885,.32,1.275) 1.8s forwards;
+    }
+    a {
+        bottom: calc(50vh - 250px);
+        padding: 12px 35px;
+        font: 1.2rem 'Arial Black';
+        text-decoration: none;
+        background: linear-gradient(135deg,#1e3c72,#2a5298);
+        border: 2px solid #83c1f5;
+        border-radius: 50px;
+        box-shadow: 0 4px 15px rgba(131,193,245,.4);
+        cursor: pointer;
+        transition: .3s;
+        animation: fade .8s ease-out 2.3s forwards;
+    }
+    a:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 6px 20px rgba(131,193,245,.7);
+        background: linear-gradient(135deg,#2a5298,#1e3c72);
+    }
+    a:active {
+        transform: translateY(1px) scale(.98);
+    }
+    @keyframes roll {
+        from { transform: translateX(-120px) rotate(0deg); }
+        to { transform: translateX(30vw) rotate(450deg); }
+    }
+    @keyframes slam {
+        from { transform: scale(2) rotate(-5deg); filter: blur(10px); }
+        to { opacity: 1; transform: scale(1) rotate(0deg); filter: blur(0); }
+    }
+    @keyframes fade {
+        from { transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+
+<img src="FREEBALL.png">
+<h1>FIFA 2026</h1>
+<a href="indexie.html">Click to Visit The Home of Football!!</a>
